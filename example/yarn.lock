@@ -4280,7 +4280,7 @@ prettier-plugin-slidev@^1.0.5:
     "@slidev/parser" "^0.47.4"
 
 prettier@^3.8.1:
-  version "3.9.10"
+  version "3.10.3"
 
 prism-theme-vars@^0.2.4, prism-theme-vars@^0.2.5:
   version "0.2.5"
